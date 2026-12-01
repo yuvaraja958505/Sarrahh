@@ -1,0 +1,4 @@
+uploads/
+logs/
+*.log
+status_update_log.txt
